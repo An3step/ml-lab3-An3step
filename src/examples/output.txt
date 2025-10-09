@@ -1,0 +1,10 @@
+name color
+apple red
+banana yellow
+strawberry red
+grape purple
+apple green
+plum purple
+kiwi brown
+potato brown
+pineapple yellow

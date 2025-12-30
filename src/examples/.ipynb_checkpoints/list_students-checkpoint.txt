@@ -1,7 +1,0 @@
-Astashko Ivan PI 1 6
-Buzun Eugene KB 1 9
-Krawchenya Leonid PM 1 4
-Koshkin Vladimir IN 1 7
-Lipin Fedor PI 2 4
-Penov Nicola PM 1 5
-Yashin Petr KB 4 8
